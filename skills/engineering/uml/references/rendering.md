@@ -14,15 +14,15 @@ The teaching examples use PlantUML **1.2024.8**, a local Java runtime (tested wi
 
 Obtain the versioned JAR from the [official release](https://github.com/plantuml/plantuml/releases/tag/v1.2024.8). Downloading tooling is separate from installing the skills. Keep it outside diagram artifact folders. The JAR used for the checked examples has SHA-256 `b88519d2f37c089a470ee7044ec011a72d130e70a61f7fcaa424179f1c1f4641`.
 
-Render SVG and PNG previews with the built-in cyborg dark theme by default. Use a different theme when the user or repository requests one.
+Use [high-contrast Cyborg](plantuml-high-contrast.puml) for SVG and PNG previews by default. Insert the style block immediately after the start marker of the render source. The block loads Cyborg and applies its color overrides. Use a different theme when the user or repository requests one.
 
-Example local commands, replacing the JAR and source paths:
+Example local commands for a source containing the style block:
 
 ```sh
 java -version
 java -jar /path/to/plantuml-1.2024.8.jar -version
-java '-Djava.awt.headless=true' '-DPLANTUML_SECURITY_PROFILE=SANDBOX' -jar /path/to/plantuml-1.2024.8.jar -charset UTF-8 -failfast2 -theme cyborg -tsvg /path/to/diagram.puml
-java '-Djava.awt.headless=true' '-DPLANTUML_SECURITY_PROFILE=SANDBOX' -jar /path/to/plantuml-1.2024.8.jar -charset UTF-8 -failfast2 -theme cyborg -tpng /path/to/diagram.puml
+java '-Djava.awt.headless=true' '-DPLANTUML_SECURITY_PROFILE=SANDBOX' -jar /path/to/plantuml-1.2024.8.jar -charset UTF-8 -failfast2 -tsvg /path/to/diagram.puml
+java '-Djava.awt.headless=true' '-DPLANTUML_SECURITY_PROFILE=SANDBOX' -jar /path/to/plantuml-1.2024.8.jar -charset UTF-8 -failfast2 -tpng /path/to/diagram.puml
 ```
 
 These commands work in a shell with Java on PATH; quote paths containing spaces. Outputs appear beside the source with matching basenames. The sandbox profile keeps the baseline self-contained and prevents remote includes. Use local reviewed definitions when more notation is needed. Check the exit status and inspect the generated file for error images and layout faults. For all teaching sources, pass the quoted `examples/*.puml` pattern in place of the single source path, from this skill folder.

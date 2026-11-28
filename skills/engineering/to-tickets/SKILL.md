@@ -41,11 +41,14 @@ Give each ticket its **blocking edges**: the other tickets that must complete be
 
 ### 4. Quiz the user
 
-Present the proposed breakdown as a numbered list. For each ticket, show:
+Call the Skill tool with "uml" before asking for approval. Provide the proposed tickets, blocking edges, test seams, and existing views. Reuse an agreed component view when it still covers the boundaries. Render and inspect a component diagram for each ticket that shows its end-to-end path and affected components. Follow UML recovery if a preview is unavailable. Identify the diagram versions covered by approval.
 
-- **Title**: short descriptive name
-- **Blocked by**: which other tickets (if any) must complete first
-- **What it delivers**: the end-to-end behaviour this ticket makes work
+Present the proposal in this order:
+
+1. **Overview.** Show one dependency graph with ticket numbers and short titles. Point arrows from each prerequisite to the ticket it unblocks. Follow the graph with a table headed **Ticket | Component Path | What you can verify**, with one concise row per ticket.
+2. **Ticket details.** Use one heading per ticket, in dependency order. Give its direct blockers and a short description of what it delivers. Embed its inspected component diagram in that section. End with **Show it working** and a concrete check that exercises a real entry point and observes the result. Use the diagram and check together to show why the ticket is a complete vertical slice.
+
+Keep ticket numbers, direct blockers, and component names consistent across the graph, table, and details. Surface unresolved questions alongside the affected tickets.
 
 Ask the user:
 

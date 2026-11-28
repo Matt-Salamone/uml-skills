@@ -1,0 +1,68 @@
+!theme cyborg
+skinparam backgroundColor #111827
+skinparam defaultFontColor #F9FAFB
+skinparam ArrowColor #67E8F9
+skinparam ArrowFontColor #F9FAFB
+
+<style>
+title {
+  BackgroundColor #1F2937
+  FontColor #F9FAFB
+  BorderColor #67E8F9
+}
+</style>
+skinparam title {
+  BackgroundColor #1F2937
+  FontColor #F9FAFB
+  BorderColor #67E8F9
+}
+
+skinparam component {
+  BackgroundColor #1F2937
+  FontColor #F9FAFB
+  BorderColor #67E8F9
+}
+
+skinparam rectangle {
+  BackgroundColor #1F2937
+  FontColor #F9FAFB
+  BorderColor #67E8F9
+}
+
+skinparam database {
+  BackgroundColor #1F2937
+  FontColor #F9FAFB
+  BorderColor #67E8F9
+}
+
+skinparam artifact {
+  BackgroundColor #1F2937
+  FontColor #F9FAFB
+  BorderColor #67E8F9
+}
+
+skinparam note {
+  BackgroundColor #4C1D6F
+  FontColor #F9FAFB
+  BorderColor #67E8F9
+}
+skinparam participant {
+  BackgroundColor #1F2937
+  FontColor #F9FAFB
+  BorderColor #67E8F9
+}
+skinparam sequence {
+  GroupBackgroundColor #111827
+  GroupHeaderBackgroundColor #1F2937
+  GroupBorderColor #67E8F9
+  GroupFontColor #F9FAFB
+  GroupHeaderFontColor #F9FAFB
+  LifeLineBorderColor #67E8F9
+}
+<style>
+groupHeader {
+  BackgroundColor #1F2937
+  FontColor #F9FAFB
+  LineColor #67E8F9
+}
+</style>
