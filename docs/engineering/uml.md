@@ -20,7 +20,7 @@ Visual decisions require a working local PlantUML renderer and a way to inspect 
 
 The question chooses the view. A class view can test ownership and multiplicities; a sequence view tests interaction order; a state view tests allowed transitions. Useful complementary views can appear together immediately. All UML types and constructs remain available, subject to checking the renderer's actual support.
 
-PlantUML source is authoritative. SVG previews are generated from it, with PNG when the discussion surface needs it. The agent inspects the preview before presenting it and checks intended meaning, consistency, and unresolved assumptions separately from rendering success. The [PlantUML documentation](https://plantuml.com/) describes the source language and renderer.
+PlantUML source is authoritative. SVG previews are generated from it, with PNG when the discussion surface needs it. Both use PlantUML's cyborg dark theme by default. The agent inspects the preview before presenting it and checks intended meaning, consistency, and unresolved assumptions separately from rendering success. The [PlantUML documentation](https://plantuml.com/) describes the source language and renderer.
 
 Exploratory sketches stay temporary. Agreement on a decision accepts the explicitly identified diagram versions included in it. Accepted source and previews live beside the supporting document, with scope, links, and a proposed-design or current-implementation designation. Claims about current implementation need implementation evidence. Semantic revisions need renewed agreement; unresolved discrepancies stay visibly stale or disputed.
 
