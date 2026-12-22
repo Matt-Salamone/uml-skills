@@ -22,16 +22,18 @@ Progress (estimate): [###-------] 2 rounds completed; ~4 remaining, including th
 Remaining topics: this round: constraints; next: alternatives; then: failure handling; then: final review.
 This estimate may change as answers reveal new dependencies or reopen decisions.
 
-❓ **Q1** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
+❓ **Q<n>** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
 
 ➡️ <your recommended answer>
 
 ---
 
-❓ **Q2** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
+❓ **Q<n+1>** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
 
 ➡️ <your recommended answer>
 ```
+
+Number questions across the whole conversation, never per round: each round continues from the last (for example, if round one had three questions, round two starts with Q4), and a re-asked question keeps its number.
 
 Word each question so "yes" accepts your recommended answer.
 
